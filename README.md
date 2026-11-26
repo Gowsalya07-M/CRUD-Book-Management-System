@@ -29,5 +29,7 @@ Create a `Book` model with the following fields:
 8. Test all CRUD operations in the browser.
 
 **Expected Result:**
+<img width="862" height="512" alt="Screenshot 2026-11-26 160907" src="https://github.com/user-attachments/assets/3f0b4494-3f38-4671-8795-a1860c46732c" />
+<img width="727" height="295" alt="Screenshot 2026-11-26 160917" src="https://github.com/user-attachments/assets/a6d1614c-2227-44c3-9ad9-44966aa2114c" />
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
